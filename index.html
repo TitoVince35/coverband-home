@@ -3,13 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <title>Coverband</title>
-<link rel="canonical" href="https://beta.coverband.fr/">
-<script>location.replace("https://beta.coverband.fr" + location.pathname + location.search + location.hash);</script>
-<meta http-equiv="refresh" content="0; url=https://beta.coverband.fr/">
+<meta name="description" content="Repertoire, setlists and gigs for your band.">
+<meta property="og:title" content="Coverband">
+<meta property="og:description" content="Repertoire, setlists and gigs for your band.">
+<meta property="og:url" content="https://coverband.fr/">
+<meta name="theme-color" content="#0c090c">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: dark; --bg: #0c090c; --text: #f7f5ee; --muted: #b9b4ae; --accent: #34d399; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 32px 16px; background: var(--bg); color: var(--text);
+    font: 18px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align: center;
+  }
+  main { max-width: 32rem; }
+  img { width: 128px; height: 128px; }
+  h1 { margin: 24px 0 8px; font-size: 2.5rem; letter-spacing: -0.02em; }
+  .tagline { margin: 0 0 8px; font-size: 1.25rem; }
+  .details { margin: 0 0 32px; color: var(--muted); }
+  .beta { margin: 0; padding-top: 24px; border-top: 1px solid #2a252a; color: var(--muted); }
+  a { color: var(--accent); font-weight: 600; }
+  [lang="fr"] .en, [lang="en"] .fr { display: none; }
+</style>
+<script>if (/^fr\b/i.test(navigator.language || "")) document.documentElement.lang = "fr";</script>
 </head>
 <body>
-<p><a href="https://beta.coverband.fr/">beta.coverband.fr</a></p>
+<main>
+  <img src="logo.svg" alt="">
+  <h1>Coverband</h1>
+  <p class="tagline">
+    <span class="en">Repertoire, setlists and gigs for your band.</span>
+    <span class="fr">Répertoire, setlists et concerts pour votre groupe.</span>
+  </p>
+  <p class="details">
+    <span class="en">Songs, lyrics and parts, setlists for each gig, and the whole band in one app, on every phone and even offline on stage.</span>
+    <span class="fr">Les morceaux, les paroles et les parties, la setlist de chaque concert, et tout le groupe dans une même app, sur chaque téléphone et même sans connexion sur scène.</span>
+  </p>
+  <p class="beta">
+    <span class="en">Coverband is in beta, open by invitation: <a href="https://beta.coverband.fr/">beta.coverband.fr</a></span>
+    <span class="fr">Coverband est en version bêta, sur invitation : <a href="https://beta.coverband.fr/">beta.coverband.fr</a></span>
+  </p>
+</main>
 </body>
 </html>
